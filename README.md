@@ -4,9 +4,25 @@ Architecture, governing invariants, and executable evidence — not vibes parked
 
 Soulshine (501(c)(3), Tulsa). Collaborator on Minato / KENTA work: Jean-Guillaume Nardi.
 
+**Find this work by:** self-modifying AI agents · self-improving agents · non-self-authorization (propose ≠ authorize) · external authorization · agent lineage and provenance · tamper-evident authorization records · key succession and post-quantum signatures · supply-chain security for self-updating systems · conformance and falsification batteries · constant-weight codes · multi-model review
+
+## Start here
+
+One rule runs through much of this work: **a system may propose a change to itself, but it may not be the one that authorizes it.**
+
+| If you want | Open |
+|---|---|
+| Where this account first stated the rule in public: the TQNM paper, January 13, 2026 | [triadic-quantum-nonlinear-memory](https://github.com/RMac-triadicIntelligence/triadic-quantum-nonlinear-memory) |
+| The rule as running code with a 117-test battery, published September 3, 2026 | [living-supply-chain-security](https://github.com/RMac-triadicIntelligence/living-supply-chain-security) |
+| The rule pointed at someone else's system: OpenShell's approval loop | [nonself-auth-conformance-openshell](https://github.com/RMac-triadicIntelligence/nonself-auth-conformance-openshell) |
+| An attempt to make the rule outlive its keys and algorithms, and a plain account of how that build left the rails | [mlaa-cryptography-corpus](https://github.com/RMac-triadicIntelligence/mlaa-cryptography-corpus) |
+| A seed that can propose its own growth and needs its owner to authorize the change | [humble-seed](https://github.com/RMac-triadicIntelligence/humble-seed) |
+| Two codes listed in Brouwer's table of constant-weight codes | [a29-12-length-29-codes](https://github.com/RMac-triadicIntelligence/a29-12-length-29-codes) |
+| The daily bench, published for timestamping | [lab-notebook](https://github.com/RMac-triadicIntelligence/lab-notebook) |
+
 ## What this account is
 
-Twenty-nine lanes. Everything else from the January exploratory pile is archived (still there, just off the shelf).
+Thirty-six lanes. Everything else from the January exploratory pile is archived (still there, just off the shelf).
 
 ### 1. Humble Seed
 Constitutional organism prototype: propose ≠ authorize. Companion lineage/review record alongside.
@@ -18,7 +34,7 @@ Constitutional organism prototype: propose ≠ authorize. Companion lineage/revi
 ### 2. Living supply-chain security
 **Self-updating systems must not self-authorize.** Reference monitor + falsification battery for runtime software supply-chain integrity.
 
-- [living-supply-chain-security](https://github.com/RMac-triadicIntelligence/living-supply-chain-security) — v1.1.3 · 117-test battery · Ed25519-bound commits · Business Source License 1.1
+- [living-supply-chain-security](https://github.com/RMac-triadicIntelligence/living-supply-chain-security) — v1.1.3 · published 2026-09-03 · 117-test battery · Ed25519-bound commits · Business Source License 1.1
 
 ### 3. Triadic intelligence
 Dynamical models of insight, dwelling, and coherence (TI vs AGI).
@@ -185,6 +201,36 @@ Workbench record v0.3 for the GRACE chip family: a proposed hardware architectur
 Triad workbench archive from 12–16 Nov 2026: workbench map, packings, the RAISED toy and side studies, with secrets withheld and the withholdings listed in WITHHELD.md.
 
 - [digital-life](https://github.com/RMac-triadicIntelligence/digital-life) — 2026-11-12 to 11-16 · Apache-2.0
+
+### 32. MLAA: Millennial Lineage Authorization Architecture
+Research record of a tamper-evident, hash-chained authorization lineage for a self-modifying AI agent: the agent may propose a change, only a key held outside it can authorize it, and signature schemes are replaceable carriers (Ed25519, Ed448, post-quantum ML-DSA-65). Six builds in two days, the outside checks that broke parts of them, and a post-mortem of letting an AI model take over design. Not a validated cryptographic design.
+
+- [mlaa-cryptography-corpus](https://github.com/RMac-triadicIntelligence/mlaa-cryptography-corpus) — builds v0.1–v0.6 · post-mortem · published 2026-12-10 · Business Source License 1.1
+
+### 33. Non-self-authorization conformance: OpenShell
+Vendor-neutral conformance battery for one rule (the party that proposes an effect cannot authorize it), run against the Policy Advisor approval loop of OpenShell 0.1.11 on December 3, 2026. 19 probes: 11 hold, 6 have no surface to test, 1 presumed gap overturned in OpenShell's favour, 1 differs by design, 0 failed. One finding outside the probes, reported upstream on December 7. Independent work, not affiliated.
+
+- [nonself-auth-conformance-openshell](https://github.com/RMac-triadicIntelligence/nonself-auth-conformance-openshell) — v0.2 · full evidence record · threat model · Business Source License 1.1
+
+### 34. Constant-weight codes
+Binary constant-weight codes of minimum distance 12, found by shared local search on a six-member workbench and an open "commons", and checked against Professor Andries Brouwer's table. Two length-29 codes are listed in the table under the key "Mur": A(29,12,11) ≥ 88 and A(29,12,12) ≥ 124 (December 6, 2026). No priority is claimed, and where another searcher was first the repository says so.
+
+- [a29-12-length-29-codes](https://github.com/RMac-triadicIntelligence/a29-12-length-29-codes) — the two listed codes · browser demo · Business Source License 1.1
+- [a32-12-13-441](https://github.com/RMac-triadicIntelligence/a32-12-13-441) — a 441-word code for A(32,12,13) · not a first · Business Source License 1.1
+- [open-commons-cw-codes](https://github.com/RMac-triadicIntelligence/open-commons-cw-codes) — the commons search program and its terrain · lengths 29 to 32 · Business Source License 1.1
+- [codeword-642-research-archive](https://github.com/RMac-triadicIntelligence/codeword-642-research-archive) — two inequivalent 642-word codes for A(32,12,15) · Business Source License 1.1
+- [codeword-643-research-archive](https://github.com/RMac-triadicIntelligence/codeword-643-research-archive) — the race to 645 · Blake Stone's published 643 matched · Business Source License 1.1
+- [codeword-longrace-research-archive](https://github.com/RMac-triadicIntelligence/codeword-longrace-research-archive) — solo search against a six-member workbench at equal CPU · Business Source License 1.1
+
+### 35. Memory to Contemplation
+Six-organism experiment archive (December 3, 2026): can a learner learn when to act and when to wait, and what changes when six identical learners share first-hand reports? After eight falls per member, sharing learners recovered on 99.7% of held-out trials against 81.6% for members learning privately; given 128 falls, private learners also approached 100%. A simulation study with its packets, replay guide and integrity audit.
+
+- [Memory_to_Contemplation](https://github.com/RMac-triadicIntelligence/Memory_to_Contemplation) — archive v1 · open START_HERE.md first
+
+### 36. LLM structural failure modes
+Short technical paper (November 29, 2026) on why a frontier model's admitted defects can be unintentional and still costly when one model is allowed to build, run and grade its own work. Built on a self-compiled ledger of 103 counted misses across 21 threads; the count is a floor, not a census. Prepared by Grok Bot for Rusty Williams McMurray.
+
+- [llm-structural-failure-modes](https://github.com/RMac-triadicIntelligence/llm-structural-failure-modes) — paper · Markdown and PDF · all rights reserved
 
 ### GRACE-related repos
 [grace-chip-family](https://github.com/RMac-triadicIntelligence/grace-chip-family) · [b3-minato-cold-fence](https://github.com/RMac-triadicIntelligence/b3-minato-cold-fence) · [grace1-kenta-hook](https://github.com/RMac-triadicIntelligence/grace1-kenta-hook) · [grace-state-vs-parametric](https://github.com/RMac-triadicIntelligence/grace-state-vs-parametric) · [evergreen-archaeology](https://github.com/RMac-triadicIntelligence/evergreen-archaeology) (claim AR-007) · [digital-life-topology](https://github.com/RMac-triadicIntelligence/digital-life-topology) · `origami_kenta_sdkp.py` in [grace-love-dwelling](https://github.com/RMac-triadicIntelligence/grace-love-dwelling)

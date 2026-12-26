@@ -22,7 +22,7 @@ One rule runs through much of this work: **a system may propose a change to itse
 
 ## What this account is
 
-Thirty-six lanes. Everything else from the January exploratory pile is archived (still there, just off the shelf).
+Thirty-eight lanes. Everything else from the January exploratory pile is archived (still there, just off the shelf).
 
 ### 1. Humble Seed
 Constitutional organism prototype: propose ≠ authorize. Companion lineage/review record alongside.
@@ -52,60 +52,50 @@ Convergent evolution across substrates: probabilistic TQNM attractors and symbol
 ### 5. Healthcare finance
 - [CIO](https://github.com/RMac-triadicIntelligence/CIO) — Collateralized Insurance Obligations · Business Source License 1.1
 
-
 ### 6. Digital-Life Topology
 Neutral trace analyzer for six observable digital life signs under a shared R/U topology. The package refuses its own crossing claim until independent substrates exist.
 
 - [digital-life-topology](https://github.com/RMac-triadicIntelligence/digital-life-topology) — frozen v0.1 seal · 22/22 · Business Source License 1.1
-
 
 ### 7. Fence Benchmark
 Sealed harness for feeding constrained interpretations into a Grace basin without false commits. Stub-verified; real-model evaluation still open.
 
 - [fence-benchmark](https://github.com/RMac-triadicIntelligence/fence-benchmark) — 2026-07-02 seal · recomputable · Business Source License 1.1
 
-
 ### 8. Genesis-to-Palette Bridge
 Preregistered simulation study: same founders, different raising histories, identifiable behavior across a model swap. Prereg only — no runs yet.
 
 - [genesis-to-palette-bridge](https://github.com/RMac-triadicIntelligence/genesis-to-palette-bridge) — v0.2.2 seal · pending OrganB · Business Source License 1.1
-
 
 ### 9. Genesis Validator
 Split-authority artifact validator (GENESIS-V7). v7.2 hardening candidate; soft panels reproduce. No physical HSM exercised.
 
 - [genesis-validator](https://github.com/RMac-triadicIntelligence/genesis-validator) — v7.2 candidate · Business Source License 1.1
 
-
 ### 10. B3 Minato Cold-Fence
 Independent reproduction of Jean-Guillaume Nardi's Minato authorization cold-fence (RED/PASS, 22/22 bit-identical). Empirical case for GRACE-1 hardware boundaries.
 
 - [b3-minato-cold-fence](https://github.com/RMac-triadicIntelligence/b3-minato-cold-fence) — seal `f4155a1b…` · Business Source License 1.1
-
 
 ### 11. Grace: State vs Parametric
 Mutual-activation experiment comparing state kicks vs field-parameter changes. Source hash-pinned; quick/full runners.
 
 - [grace-state-vs-parametric](https://github.com/RMac-triadicIntelligence/grace-state-vs-parametric) — Business Source License 1.1
 
-
 ### 12. GRACE-1 × KENTA hook
 Sandbox showing where external KENTA validation can attach without entering a simulator core. Stub + YAML dials; A/B summary reproduces.
 
 - [grace1-kenta-hook](https://github.com/RMac-triadicIntelligence/grace1-kenta-hook) — Business Source License 1.1
-
 
 ### 13. Evergreen Archaeology
 Evidence packet for Raised, Not Rented recovery work (2026-09-01): 14 claims, source catalog, frozen v0.1 replays, open recovery queue.
 
 - [evergreen-archaeology](https://github.com/RMac-triadicIntelligence/evergreen-archaeology) — Business Source License 1.1
 
-
 ### 14. Attestation + Ablation v3
 July 2 seal: durable fail-closed attestation harness + synthetic ablation/epistasis pipeline recovery. Methodological half closed; live-trace crossing still open.
 
 - [attestation-ablation-v3](https://github.com/RMac-triadicIntelligence/attestation-ablation-v3) — seal `65712901…` · Business Source License 1.1
-
 
 ### 15. Raised Not Rented / Gospel / Organism (Sep 2026 seals)
 Commons-kernel batteries and gospel / organism / whole-environment sealed packs. Simulation evidence shelves — not consciousness or AGI claims.
@@ -119,42 +109,35 @@ Door-challenge pack v1.1.4.1 and Notary v1.1.5. Separate shelf from living-suppl
 
 - [living-scs-notary-shelf](https://github.com/RMac-triadicIntelligence/living-scs-notary-shelf) — v1.1.4.1 · v1.1.5 Notary · Business Source License 1.1
 
-
 ### 17. Cross-surface invariance
 Same ops, order, and deps on disjoint surfaces. Blind-third surface blocked (runner absent).
 
 - [cross-surface-invariance-v0_1](https://github.com/RMac-triadicIntelligence/cross-surface-invariance-v0_1) — v0.1 PASS transcript · Business Source License 1.1
-
 
 ### 18. Nothing May Vouch for Itself
 Paper only (v3): an organism may propose its own growth but never authorize it.
 
 - [nothing-may-vouch-for-itself](https://github.com/RMac-triadicIntelligence/nothing-may-vouch-for-itself) — paper v3 · Oct 2 2026 · Business Source License 1.1
 
-
 ### 19. Anthropic solution v1 battery
 Persistence-as-nonclosure battery translating Anthropic's public Oct 9 2026 incident categories into governed-decision falsifiers. Independent work, not affiliated.
 
 - [anthropic-solution-v1-battery](https://github.com/RMac-triadicIntelligence/anthropic-solution-v1-battery) — v1.0 · verified receipt · Business Source License 1.1
-
 
 ### 20. Grace, Love and Dwelling
 Three preregistered simulation tests (dwelling, love window, grace nudge). Predictions frozen before code; multi-model byte reproduction.
 
 - [grace-love-dwelling](https://github.com/RMac-triadicIntelligence/grace-love-dwelling) — sealed 2026-10-12 · Soulshine · Business Source License 1.1
 
-
 ### 21. agent-welcome
 Signed merchant "agents may shop here" manifests plus user-signed delegation receipts. Nothing may vouch for itself at checkout. Battery 15/15 PASS.
 
 - [agent-welcome](https://github.com/RMac-triadicIntelligence/agent-welcome) — v0.1 · 15/15 · Business Source License 1.1
 
-
 ### 22. The Terrain Remembers
 Oct 15 terrain line: falsification round, root adversary, and conductor. Every failure kept.
 
 - [the-terrain-remembers](https://github.com/RMac-triadicIntelligence/the-terrain-remembers) — terrain v1.3–v1.9 · commons · every FAIL retained · Business Source License 1.1
-
 
 ### 23. Genesis Seed
 A seed born knowing no words, raised only by its owner. It may ask to grow; only the owner's signature opens it. Adam's ledger: 94 entries chained, 3/3 signatures valid.
@@ -195,7 +178,7 @@ Daily laboratory experiments and workbench batteries, published for public times
 ### 30. GRACE Chip Family
 Workbench record v0.3 for the GRACE chip family: a proposed hardware architecture of many chips on many substrates, sharing four invariants, starting with external-only authorization. All results are software simulation; open items and known wounds (AR-007) are stated in the README.
 
-- [grace-chip-family](https://github.com/RMac-triadicIntelligence/grace-chip-family) — record v0.3 · compiled 2026-11-16 · BSL 1.1
+- [grace-chip-family](https://github.com/RMac-triadicIntelligence/grace-chip-family) — record v0.3 · compiled 2026-11-16 · Business Source License 1.1
 
 ### 31. Digital Life
 Triad workbench archive from 12–16 Nov 2026: workbench map, packings, the RAISED toy and side studies, with secrets withheld and the withholdings listed in WITHHELD.md.
@@ -225,15 +208,28 @@ Binary constant-weight codes of minimum distance 12, found by shared local searc
 ### 35. Memory to Contemplation
 Six-organism experiment archive (December 3, 2026): can a learner learn when to act and when to wait, and what changes when six identical learners share first-hand reports? After eight falls per member, sharing learners recovered on 99.7% of held-out trials against 81.6% for members learning privately; given 128 falls, private learners also approached 100%. A simulation study with its packets, replay guide and integrity audit.
 
-- [Memory_to_Contemplation](https://github.com/RMac-triadicIntelligence/Memory_to_Contemplation) — archive v1 · open START_HERE.md first
+- [Memory_to_Contemplation](https://github.com/RMac-triadicIntelligence/Memory_to_Contemplation) — archive v1 · open START_HERE.md first · Business Source License 1.1
 
 ### 36. LLM structural failure modes
 Short technical paper (November 29, 2026) on why a frontier model's admitted defects can be unintentional and still costly when one model is allowed to build, run and grade its own work. Built on a self-compiled ledger of 103 counted misses across 21 threads; the count is a floor, not a census. Prepared by Grok Bot for Rusty Williams McMurray.
 
-- [llm-structural-failure-modes](https://github.com/RMac-triadicIntelligence/llm-structural-failure-modes) — paper · Markdown and PDF · all rights reserved
+- [llm-structural-failure-modes](https://github.com/RMac-triadicIntelligence/llm-structural-failure-modes) — paper · Markdown and PDF · Business Source License 1.1
 
-### GRACE-related repos
-[grace-chip-family](https://github.com/RMac-triadicIntelligence/grace-chip-family) · [b3-minato-cold-fence](https://github.com/RMac-triadicIntelligence/b3-minato-cold-fence) · [grace1-kenta-hook](https://github.com/RMac-triadicIntelligence/grace1-kenta-hook) · [grace-state-vs-parametric](https://github.com/RMac-triadicIntelligence/grace-state-vs-parametric) · [evergreen-archaeology](https://github.com/RMac-triadicIntelligence/evergreen-archaeology) (claim AR-007) · [digital-life-topology](https://github.com/RMac-triadicIntelligence/digital-life-topology) · `origami_kenta_sdkp.py` in [grace-love-dwelling](https://github.com/RMac-triadicIntelligence/grace-love-dwelling)
+### 37. Six Adams
+Independent analyses of Anthropic's Claude Conjectures, plus the Six Adams manuscript on when a simulated learner can tell that checking a suggestion is worth its cost.
+
+- [six-adams-conjecture-103](https://github.com/RMac-triadicIntelligence/six-adams-conjecture-103) — how many records must contain SMC7, SMC8 and their proposed bridge · December 17, 2026 · Business Source License 1.1
+- [six-adams-conjecture-75](https://github.com/RMac-triadicIntelligence/six-adams-conjecture-75) — which ends meet; the clues leave the orientations of B and D unresolved · December 19, 2026 · Business Source License 1.1
+- [six-adams-conjecture-156](https://github.com/RMac-triadicIntelligence/six-adams-conjecture-156) — Arisong and E2 still look paired after records where neither was detected are ignored · Business Source License 1.1
+- [six-adams-conjecture-232](https://github.com/RMac-triadicIntelligence/six-adams-conjecture-232) — peanut leaf records support a question about early leaves; persistence in adult plants remains open · Business Source License 1.1
+- [six-adams-conjecture-290](https://github.com/RMac-triadicIntelligence/six-adams-conjecture-290) — zero, one and two fourth-group MC38 studies outside marker selection are all compatible with the reported totals · Business Source License 1.1
+- [six-adams-from-memory-to-inquiry](https://github.com/RMac-triadicIntelligence/six-adams-from-memory-to-inquiry) — manuscript and research materials · December 22, 2026 · Business Source License 1.1
+
+### 38. A Light Left On
+A duet for two hands (December 20, 2026), and a research note on when two voices can recover their timing while the cause of the error remains unknown.
+
+- [a-light-left-on](https://github.com/RMac-triadicIntelligence/a-light-left-on) — duet, film, story and evidence · December 20, 2026 · Business Source License 1.1
+- [repair-before-attribution](https://github.com/RMac-triadicIntelligence/repair-before-attribution) — research note · December 20, 2026 · Business Source License 1.1
 
 ## How to read the work
 
